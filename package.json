@@ -1,0 +1,18 @@
+{
+    "name": "docker-sandbox",
+    "description": "simple personal docker sandbox",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "node ./dist/app.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "express": "^5.3.0"
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.6",
+        "@types/node": "^26.6.11",
+        "typescript": "^7.0.2"
+    }
+}
